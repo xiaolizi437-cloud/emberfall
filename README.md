@@ -1,6 +1,8 @@
 # EMBERFALL · 余烬求生
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/c/best-survival-game-20261130-2200)
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/xiaolizi437-cloud/emberfall/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/xiaolizi437-cloud/emberfall/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
 
 一座 2560×1800 的野外，一个人，一团火。白天 120 秒一个轮回：62% 是白天，之后入夜。
 白天砍树、采石、摘浆果、割纤维；入夜狼群来了，靠火把、长矛、营火和木墙活到天亮。
